@@ -1,9 +1,8 @@
-import certificates from './assets/certificates.png';
-import blog from './assets/blog.png';
-import library from './assets/library.png';
+import quotes from './assets/quotes.png';
+import news from './assets/news.png';
+import calender from './assets/calender.png';
 import portfolio from './assets/portfolio.png';
-import teams_picker from './assets/teams_picker.png';
-import teams_picker_gif from './assets/teams_picker.gif';
+import weather from './assets/weather.png';
 
 interface ProjectType {
   main: string;
@@ -16,12 +15,12 @@ interface ProjectType {
 
 export const projects: Array<ProjectType> = [
   {
-    name: 'certificates',
-    link: 'http://certificates.felipeschmidt.me',
-    repo: 'https://github.com/FelipeESchmidt/React-CertificatesPage-Typescript',
-    main: certificates,
-    minor: certificates,
-    description: 'React app to show my certificates.',
+    name: 'Quotes App',
+    link: 'https://quotes-applications.netlify.app/',
+    repo: 'https://github.com/WahabKhann/quote-app',
+    main: quotes,
+    minor: quotes,
+    description: 'React app to Genrate random Quotes.',
   },
   {
     name: 'portfolio',
@@ -32,27 +31,27 @@ export const projects: Array<ProjectType> = [
     description: 'React parallax app to show my portfolio. (This one)',
   },
   {
-    name: 'blog',
-    link: 'http://blog.felipeschmidt.me',
-    repo: 'https://github.com/FelipeESchmidt/React--Sistema--Blog',
-    main: blog,
-    minor: blog,
-    description: 'React app to create post and commentaries on them.',
+    name: 'News App',
+    link: 'https://news-app-wahab.netlify.app/',
+    repo: 'https://github.com/WahabKhann/News-App',
+    main: news,
+    minor: news,
+    description: 'React App of News of different categories.',
   },
   {
-    name: 'library',
-    link: 'http://library.felipeschmidt.me',
-    repo: 'https://github.com/FelipeESchmidt/React--Sistema--Biblioteca',
-    main: library,
-    minor: library,
-    description: 'React app to sort books in some shelves.',
+    name: 'Calender App',
+    link: 'https://calendar-app-wahab.netlify.app/',
+    repo: 'https://github.com/WahabKhann/Calendar-App',
+    main: calender,
+    minor: calender,
+    description: 'React app for calender and adding events.',
   },
   {
-    name: 'teams-picker',
-    link: 'http://teams-picker.felipeschmidt.me',
-    repo: 'https://github.com/FelipeESchmidt/Teams-picker',
-    main: teams_picker_gif,
-    minor: teams_picker,
+    name: 'Weather App',
+    link: 'https://live-weather-app-wahab.netlify.app/',
+    repo: 'https://github.com/WahabKhann/Live-Weather-App',
+    main: weather,
+    minor: weather,
     description: 'React app to create teams from some players list.',
   },
 ];

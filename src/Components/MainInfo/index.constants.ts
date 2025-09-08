@@ -9,10 +9,12 @@ interface Social {
   icon: IconType;
 }
 
-export const whoIAm: string = "Sup, I'm Felipe Schmidt";
-export const whatIAm: string = "I'm a Brazilian Front-end Developer and a Computer Scientist";
+export const whoIAm: string = "Hi there, I'm Abdul Wahab!";
+export const whatIAm: string =
+  "I'm an Energatic Front-end Developer and a Computer Scientist ready to learn and grow!";
 export const whoIWannaBe: Array<string> = [
-  'Graduated in Computer Scientist',
+  'Graduated in Computer Science',
+  'Graduated in Diploma  Information Technology',
   'Studying to become a FullStack Developer',
   'Studying to become a Better Person',
   'Studying to become a Better Professional',
@@ -20,15 +22,15 @@ export const whoIWannaBe: Array<string> = [
 export const whoIWannaBeTimes: Array<number> = [1500, 1500, 1500, 5000];
 
 export const socials: Array<Social> = [
-  { name: 'github', href: 'https://github.com/FelipeESchmidt', icon: BsGithub },
+  { name: 'github', href: 'https://github.com/WahabKhann', icon: BsGithub },
   {
     name: 'linkedin',
-    href: 'https://www.linkedin.com/in/felipe-ernesto-schmidt/',
+    href: 'https://www.linkedin.com/in/abdul-wahab-khan-32a4a6231/',
     icon: BsLinkedin,
   },
   {
     name: 'instagram',
-    href: 'https://www.instagram.com/feschmidt_/',
+    href: 'https://www.instagram.com/i.m.wahab/',
     icon: BsInstagram,
   },
   {
@@ -38,7 +40,7 @@ export const socials: Array<Social> = [
   },
   {
     name: 'email',
-    href: 'mailto:contact@felipeschmidt.me?subject=Contact from website&body=Your message',
+    href: 'mailto:abdulwahab.web73@gmail.com?subject=Contact from website&body=Your message',
     icon: FiMail,
   },
 ];

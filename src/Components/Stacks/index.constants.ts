@@ -14,6 +14,8 @@ export const stacks: Array<StackProps> = [
   { name: 'SASS', goodAt: 'advanced' },
   { name: 'PHP', goodAt: 'intermediate' },
   { name: 'NodeJS', goodAt: 'intermediate' },
+  { name: 'Express', goodAt: 'intermediate' },
+  { name: '', goodAt: 'advanced' },
   { name: 'SQL', goodAt: 'intermediate' },
   { name: 'Python', goodAt: 'beginner' },
 ];

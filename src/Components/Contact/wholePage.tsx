@@ -2,13 +2,18 @@ import * as React from 'react';
 
 import { socials } from '../MainInfo/index.constants';
 import { Social } from '../MainInfo/index.styles';
-import Form from '../Form';
+import ContactForm from './ContactForm';
 
 import * as S from './index.styles';
 
 import me from './assets/me.png';
 
 function WholeContactPage() {
+  const handleFormSubmit = (formData: { [key: string]: string }) => {
+    console.log('Form submitted:', formData);
+    // Here, you can integrate an email-sending service like EmailJS or an API endpoint
+  };
+
   return (
     <S.WholePageWrapper>
       <S.Breadcrumb>
@@ -28,12 +33,7 @@ function WholeContactPage() {
         </S.StyledMiniContainer>
 
         <S.StyledBigContainer>
-          <Form onSubmit={(info: any) => console.log(info)} />
-          <S.StyledOverlayDisabled>
-            <div>
-              <span>Available in future</span>
-            </div>
-          </S.StyledOverlayDisabled>
+          <ContactForm onSubmit={handleFormSubmit} />
         </S.StyledBigContainer>
 
         <S.StyledMiniContainer left={false}>

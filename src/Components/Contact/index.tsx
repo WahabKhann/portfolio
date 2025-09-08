@@ -12,6 +12,12 @@ import { useResponsive } from '../../Hooks/useResponsive';
 
 function Contact() {
   const isResponsive = useResponsive();
+
+  const handleFormSubmit = (info: any) => {
+    console.log('Form submitted:', info);
+    // Here, you can integrate an email-sending service like EmailJS or an API endpoint
+  };
+
   return (
     <>
       <ParallaxLayer
@@ -41,14 +47,9 @@ function Contact() {
           </S.ImageWrapper>
         </S.StyledMiniContainer>
       </ParallaxLayer>
-      <ParallaxLayer offset={10.2} speed={3.5} style={{ pointerEvents: 'none' }}>
+      <ParallaxLayer offset={10.2} speed={3.5} style={{ pointerEvents: 'auto' }}>
         <S.StyledBigContainer>
-          <Form onSubmit={(info: any) => console.log(info)} />
-          <S.StyledOverlayDisabled>
-            <div>
-              <span>Available in future</span>
-            </div>
-          </S.StyledOverlayDisabled>
+          <Form onSubmit={handleFormSubmit} />
         </S.StyledBigContainer>
       </ParallaxLayer>
     </>

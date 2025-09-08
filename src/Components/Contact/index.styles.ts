@@ -39,14 +39,16 @@ export const StyledMiniContainer = styled.div<{ left: boolean }>`
 export const StyledBigContainer = styled.div`
   position: relative;
   width: 44%;
+  filter: none;
+  opacity: 1;
   height: 600px;
   margin-left: 28%;
   background-color: #424242;
   box-shadow: 5px 0 5px -4px ${({ theme }) => theme.dark},
     -5px 0 5px -4px ${({ theme }) => theme.dark};
   border-radius: 40px;
-  pointer-events: none;
-  z-index: 2;
+  pointer-events: auto;
+  z-index: 1;
   ${media768px} {
     width: 90%;
     margin-left: 5%;
@@ -63,6 +65,7 @@ export const StyledOverlayDisabled = styled.div`
   background-color: rgba(0, 0, 0, 0.7);
   cursor: not-allowed;
   border-radius: 40px;
+  display: none; /* Ensure the overlay is not rendered */
 
   div {
     display: flex;
@@ -185,4 +188,37 @@ export const Breadcrumb = styled.div`
       color: ${({ theme }) => theme.selected};
     }
   `}
+`;
+
+// Duplicate import removed
+
+export const FormWrapper = styled.form`
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  label {
+    font-weight: bold;
+  }
+
+  input,
+  textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+
+  button {
+    padding: 0.75rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+
+    &:hover {
+      background-color: #0056b3;
+    }
+  }
 `;
