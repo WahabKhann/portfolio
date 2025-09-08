@@ -24,8 +24,8 @@ export const projects: Array<ProjectType> = [
   },
   {
     name: 'portfolio',
-    link: 'https://felipeschmidt.me',
-    repo: 'https://github.com/FelipeESchmidt/my-portfolio',
+    link: 'https://portfolio-wahabweb.netlify.app/',
+    repo: 'https://github.com/Mohiz20/wahab-portfolio',
     main: portfolio,
     minor: portfolio,
     description: 'React parallax app to show my portfolio. (This one)',
@@ -52,6 +52,6 @@ export const projects: Array<ProjectType> = [
     repo: 'https://github.com/WahabKhann/Live-Weather-App',
     main: weather,
     minor: weather,
-    description: 'React app to create teams from some players list.',
+    description: 'React app to show weather and some stats.',
   },
 ];
