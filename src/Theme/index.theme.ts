@@ -7,7 +7,7 @@ export const theme = {
   disabled: '#9e9e9e',
   info: '#01579b',
   red: '#c62828',
-  advanced: '#8ABB6C',
-  intermediate: '#F97A00',
-  beginner: '#FB4141  ',
+  advanced: '#375A7F',
+  intermediate: '#4D7CAE',
+  beginner: '#6A99CB  ',
 };
