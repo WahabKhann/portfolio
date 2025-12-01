@@ -12,24 +12,26 @@ export const getYears = () => {
 export const lifetime: Array<LifeTimeProps> = [
   {
     year: 2003,
-    title: 'I was born',
-    description: 'On December 17th around 7 am I came into the world.',
+    title: 'Birth',
+    description:
+      'Came to this world on 17th December 2003 in a town of Abbottabad named NawanShehr, Kpk, Pakistan.',
   },
   {
     year: 2016,
     title: 'High school',
-    description: 'I started my high school with Computer-Science as main subject.',
+    description:
+      'I started my high school with Computer-Science as main subject. Build core concepts in programming, algorithms, and problem-solving.',
   },
   {
     year: 2017,
     title: 'Started programming',
-    description: `My coding journey started with C programming, and it was at that moment that I found exactly what I love to do,
-      what makes me happy and makes me feel free.`,
+    description: `My coding journey started with C and C++ programming, and it was very exciting at first when I write a piece of code and wait to see some thing intrusting happen which kept me motivated to learn more.`,
   },
   {
     year: 2018,
     title: 'Graduated',
-    description: 'I got graduated at high school with good grades in Computer-Science subject.',
+    description:
+      'I got graduated from high school with good grades in Computer-Science as major subject. ',
   },
   {
     year: 2019,
@@ -39,35 +41,40 @@ export const lifetime: Array<LifeTimeProps> = [
   {
     year: 2020,
     title: 'Deploma of Information Technology',
-    description: `I completed a diploma in Information Technology, which provided me with a solid foundation
-      in programming and computer science fundamentals.`,
+    description: `While studying in college I also completed a diploma in Information Technology(DIT) , which provided me with a solid foundation
+      in programming and computer systems, web development, enhancing my technical skills and knowledge.`,
   },
   {
     year: 2021,
     title: 'Started University',
     description: `I started my Computer Science graduation at Aust (Abbottabad university of Science and technology),
-    a university in Kpk Abbottabad, Pakistan.`,
+    a university in Kpk Abbottabad, Pakistan. This marked the beginning of my formal education in computer science and technology.`,
   },
   {
     year: 2022,
     title: 'Frontend  Developer',
-    description: `Led frontend team in building responsive, intuitive web apps with React, JavaScript, HTML5, and CSS3.
+    description: ` Acompained my team in building responsive, intuitive web apps with React, JavaScript, HTML5, and CSS3.
     Translated UI/UX designs into high-performance, pixel-perfect interfaces..`,
   },
   {
     year: 2023,
     title: 'Juinor Backtend Developer',
-    description: `Led backend team in building and deploying scalable systems.
+    description: `Held partof a  backend team in building and deploying scalable systems.
     Developed RESTful APIs with Express, MongoDB, Mongoose, and Postman; optimized DB queries for performance.`,
   },
   {
     year: 2024,
     title: 'Backtend Developer',
-    description: `Managed end-to-end data pipeline: ingestion, cleaning, validation, and delivery. Built custom backends for web scraping, extraction, and transformation.`,
+    description: `Managed end-to-end data pipeline: ingestion, cleaning, validation, and delivery. Built custom backends for web scraping, extraction, and transformation. Implemented RESTful APIs with Node.js, Express, and MongoDB to serve processed data to frontend applications.`,
   },
   {
     year: 2025,
-    title: 'Computer Science Graduation',
-    description: `Then, I've graduated with a degree in Computer Science, solidifying my foundation in the tech industry.`,
+    title: 'Graduation',
+    description: ` I've graduated with a degree in Computer Science, solidifying my foundation in the tech industry. This milestone marks the culmination of years of study and practical experience, preparing me for a successful career in technology.`,
+  },
+  {
+    year: 2026,
+    title: 'After Graduation',
+    description: ` Planning to pursue a career in software development, focusing on backend technologies and data engineering. Eager to apply my skills in real-world projects and contribute to innovative tech solutions.`,
   },
 ];
